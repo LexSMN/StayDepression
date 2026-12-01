@@ -10,6 +10,8 @@ TagManager:
   - sig casa
   - sig cuarto
   - sig consulta
+  - pasillo
+  - sig sala
   layers:
   - Default
   - TransparentFX

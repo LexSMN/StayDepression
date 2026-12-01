@@ -1,5 +1,8 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
+using System.Collections.Generic;
+
 
 public class MUROS : MonoBehaviour
 {
@@ -15,14 +18,15 @@ public class MUROS : MonoBehaviour
         
     }
 
-    private void OnTrigerEnter2D (Collider2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.tag == "sig pasillo")
+        if (collision.gameObject.name == "pasillo")
         {
             SceneManager.LoadScene(2);
+            //Destroy(gameObject);
         }
 
-        if (collision.tag == "sig Class")
+        if (collision.tag == "sig class")
         {
             SceneManager.LoadScene(3);
         }
@@ -46,10 +50,11 @@ public class MUROS : MonoBehaviour
         {
             Invoke("dormir", 1);
         }
+    }
 
          private void dormir()
     {
         SceneManager.LoadScene(7);
     }
 }
-}
+
