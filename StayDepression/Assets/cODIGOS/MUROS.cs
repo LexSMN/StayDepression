@@ -6,10 +6,11 @@ using System.Collections.Generic;
 
 public class MUROS : MonoBehaviour
 {
+    Animator anim;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        anim = GetComponent<Animator>();
     }
 
     // Update is called once per frame
@@ -48,11 +49,13 @@ public class MUROS : MonoBehaviour
 
         if (collision.tag == "sig consulta")
         {
-            Invoke("dormir", 1);
+            Destroy(gameObject);
+            anim.SetTrigger("dormir");
+            Invoke("Con", 2);
         }
     }
 
-         private void dormir()
+         private void Con()
     {
         SceneManager.LoadScene(7);
     }

@@ -12,6 +12,7 @@ TagManager:
   - sig consulta
   - pasillo
   - sig sala
+  - personaje
   layers:
   - Default
   - TransparentFX
