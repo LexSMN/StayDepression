@@ -13,6 +13,7 @@ TagManager:
   - pasillo
   - sig sala
   - personaje
+  - PSIC
   layers:
   - Default
   - TransparentFX

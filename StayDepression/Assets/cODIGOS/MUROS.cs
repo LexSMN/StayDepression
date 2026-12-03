@@ -2,12 +2,15 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
 using System.Collections.Generic;
+using System;
 
 
 public class MUROS : MonoBehaviour
 {
     Animator anim;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+   // [SerializeField] private GameObject zzz;
+    
+    //  MonoBehaviour is created
     void Start()
     {
         anim = GetComponent<Animator>();
@@ -51,7 +54,22 @@ public class MUROS : MonoBehaviour
         {
             Destroy(gameObject);
             anim.SetTrigger("dormir");
-            Invoke("Con", 2);
+            //Invoke("Con", 2);
+        }
+
+        if (collision.tag == "personaje")
+        {
+            anim.SetTrigger("dormir");
+            Invoke("Con", 3);
+            //zzz.SetActive(false);
+
+        }
+
+        if (collision.tag == "PSIC")
+        {
+            SceneManager.LoadScene(8);
+            //zzz.SetActive(false);
+
         }
     }
 
