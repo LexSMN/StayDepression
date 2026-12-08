@@ -228,14 +228,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ActivadorDialogo
   dialogos:
-  - '*vibra* Mensaje'
-  - '*vibra* Llamada perdida'
-  - '*vibra* Mensaje'
-  - '*vibra* Llamada perdida'
-  - "VALERIA: Quer\xEDa poder con todo..."
-  - " pero nunca supe c\xF3mo decir que ya no pod\xEDa m\xE1s."
-  - "A veces, detr\xE1s de un 'estoy bien' existe alguien que necesita ser escuchado."
-  - "No ignores las se\xF1ales. Pedir ayuda puede marcar la diferencia."
+  - '.......
+
+'
   iniciarAlComenzarEscena: 1
   requiereTecla: 0
   teclaInteraccion: 101
@@ -510,7 +505,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -28.2, y: -27.6}
+  m_AnchoredPosition: {x: -28.200012, y: -27.600006}
   m_SizeDelta: {x: 41.9, y: 40.7}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1445346902
@@ -825,7 +820,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: 'respuestaA.Array.data[0]'
-      value: ...
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: 'respuestaB.Array.data[0]'

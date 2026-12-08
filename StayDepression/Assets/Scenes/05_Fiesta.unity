@@ -764,7 +764,7 @@ MonoBehaviour:
   - "AMIGA: Vale, \xBFqu\xE9 tienes? Has estado muy callada \xFAltimamente."
   - 'VALERIA: Nada, solamente estoy cansada.'
   - "AMIGA: Sabes que puedes contar conmigo, \xBFverdad?"
-  iniciarAlComenzarEscena: 1
+  iniciarAlComenzarEscena: 0
   requiereTecla: 0
   teclaInteraccion: 101
 --- !u!4 &1282830296
@@ -814,7 +814,7 @@ GameObject:
   - component: {fileID: 1469436698}
   m_Layer: 0
   m_Name: Square (1)
-  m_TagString: sig casa
+  m_TagString: sig cuarto
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

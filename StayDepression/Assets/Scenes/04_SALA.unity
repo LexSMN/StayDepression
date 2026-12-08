@@ -831,7 +831,7 @@ MonoBehaviour:
     contigo?"
   - 'PADRE: Creemos que necesitas organizar mejor tu tiempo. Todos tenemos responsabilidades.'
   - "VALERIA: Es que \xFAltimamente siento que no me alcanza el d\xEDa para nada..."
-  iniciarAlComenzarEscena: 1
+  iniciarAlComenzarEscena: 0
   requiereTecla: 0
   teclaInteraccion: 101
 --- !u!4 &1422084343

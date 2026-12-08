@@ -72,7 +72,7 @@ public class MUROS : MonoBehaviour
 
         if (collision.tag == "PSIC")
         {
-            SceneManager.LoadScene(8);
+            SceneManager.LoadScene(9);
             //zzz.SetActive(false);
 
         }

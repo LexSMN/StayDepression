@@ -64,7 +64,8 @@ public class DialogueManager : MonoBehaviour
         escribiendo = false;
     }
 
-    void SiguienteLinea()
+    
+        void SiguienteLinea()
     {
         if (indice < lineas.Length - 1)
         {

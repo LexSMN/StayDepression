@@ -566,8 +566,46 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2574565738178002312, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1440062930}
   m_SourcePrefab: {fileID: 100100000, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+--- !u!1 &1440062928 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2574565738178002312, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+  m_PrefabInstance: {fileID: 1440062927}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1440062929 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5244033536175147749, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+  m_PrefabInstance: {fileID: 1440062927}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!114 &1440062930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1440062928}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb0be9f8a4fc1734b8b49f747997954d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PresentacionYObjetivo
+  imagenExteriorUI: {fileID: 0}
+  spriteLugarExterior: {fileID: 0}
+  segundosExterior: 2
+  duracionFundido: 0.8
+  dialogoEscena: {fileID: 524212149}
+  textoObjetivoUI: {fileID: 1440062929}
+  mensajeObjetivo: Mejorar como persona
 --- !u!1 &1714083192
 GameObject:
   m_ObjectHideFlags: 0
