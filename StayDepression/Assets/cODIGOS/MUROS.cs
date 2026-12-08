@@ -47,12 +47,12 @@ public class MUROS : MonoBehaviour
 
         if (collision.tag == "sig cuarto")
         {
-            SceneManager.LoadScene(6);
+            SceneManager.LoadScene(7);
         }
 
         if (collision.tag == "sig fiesta")
         {
-            SceneManager.LoadScene(7);
+            SceneManager.LoadScene(6);
         }
 
         if (collision.tag == "sig consulta")
@@ -80,7 +80,7 @@ public class MUROS : MonoBehaviour
 
          private void Con()
     {
-        SceneManager.LoadScene(7);
+        SceneManager.LoadScene(8);
     }
 }
 

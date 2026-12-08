@@ -772,7 +772,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -790,7 +790,7 @@ Transform:
   m_GameObject: {fileID: 1307233145}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.94, y: -1.6505, z: 0}
+  m_LocalPosition: {x: -8.98, y: -1.69, z: 0}
   m_LocalScale: {x: 1, y: 5.7391, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1097,7 +1097,7 @@ GameObject:
   - component: {fileID: 1927409323}
   m_Layer: 0
   m_Name: Square
-  m_TagString: sig cuarto
+  m_TagString: sig fiesta
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1170,7 +1170,7 @@ Transform:
   m_GameObject: {fileID: 1927409320}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.6396, y: 0.0045, z: 0}
+  m_LocalPosition: {x: 8.65, y: 0.04, z: 0}
   m_LocalScale: {x: 0.4808, y: 9.871, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

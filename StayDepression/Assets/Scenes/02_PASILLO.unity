@@ -127,6 +127,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 444409589833726502, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2574565738178002312, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: m_Name
       value: Canvas
@@ -175,8 +179,16 @@ PrefabInstance:
       value: "AMIGO: Est\xE1 bien, pero no te olvides de nosotros."
       objectReference: {fileID: 0}
     - target: {fileID: 4448057765863380794, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 845481228}
+    - target: {fileID: 4448057765863380794, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: m_RenderMode
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4448057765863380794, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8372467993065101819, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: m_Pivot.x
@@ -1059,7 +1071,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 4
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3888868614641088241, guid: c8a922f36b6e8a742ac882ae5f6e0cac, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
