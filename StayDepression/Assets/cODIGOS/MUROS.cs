@@ -50,6 +50,11 @@ public class MUROS : MonoBehaviour
             SceneManager.LoadScene(6);
         }
 
+        if (collision.tag == "sig fiesta")
+        {
+            SceneManager.LoadScene(7);
+        }
+
         if (collision.tag == "sig consulta")
         {
             Destroy(gameObject);

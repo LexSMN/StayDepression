@@ -850,6 +850,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 444409589833726502, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2574565738178002312, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: m_Name
       value: Canvas
@@ -864,7 +868,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: cargarFinalAlTerminar
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: respuestaA.Array.size
@@ -883,6 +887,26 @@ PrefabInstance:
       propertyPath: 'respuestaB.Array.data[0]'
       value: "VALERIA: Solamente un rato m\xE1s... Si termino todo, tal vez ma\xF1ana
         sea diferente."
+      objectReference: {fileID: 0}
+    - target: {fileID: 4448057765863380794, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 1858453852}
+    - target: {fileID: 4448057765863380794, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_RenderMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4448057765863380794, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7461898376049834670, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_fontSize
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 7461898376049834670, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 8372467993065101819, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: m_Pivot.x
@@ -963,6 +987,14 @@ PrefabInstance:
     - target: {fileID: 8372467993065101819, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8722927463521714378, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 122.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 8722927463521714378, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 76.22
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
