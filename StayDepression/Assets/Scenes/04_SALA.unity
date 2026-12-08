@@ -255,6 +255,28 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+--- !u!114 &123540069 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5244033536175147749, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+  m_PrefabInstance: {fileID: 123540068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!114 &123540070 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 444409589833726502, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+  m_PrefabInstance: {fileID: 123540068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &272887606
 GameObject:
   m_ObjectHideFlags: 0
@@ -448,6 +470,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1422084343}
   - component: {fileID: 1422084342}
+  - component: {fileID: 1422084344}
   m_Layer: 0
   m_Name: DialogoEscena
   m_TagString: Untagged
@@ -490,6 +513,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1422084344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1422084341}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb0be9f8a4fc1734b8b49f747997954d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PresentacionYObjetivo
+  imagenExteriorUI: {fileID: 123540070}
+  spriteLugarExterior: {fileID: -768017238127916244, guid: 86122dbbca1ab314db06db003c0b8ef7, type: 3}
+  segundosExterior: 2
+  duracionFundido: 0.8
+  dialogoEscena: {fileID: 1422084342}
+  textoObjetivoUI: {fileID: 123540069}
+  mensajeObjetivo: Ve a una fiesta
 --- !u!1 &1650862135
 GameObject:
   m_ObjectHideFlags: 0

@@ -747,6 +747,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 3082776634500744254, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 169.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3082776634500744254, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -53.82
+      objectReference: {fileID: 0}
     - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: opcionA
       value: "Apagar la alarma, respirar profundamente y reconocer que est\xE1 cansada."
@@ -757,20 +765,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: respuestaA.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: respuestaB.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: 'respuestaA.Array.data[0]'
-      value: 'VALERIA: Estoy muy cansada... necesito respirar un momento. No puedo
-        con todo al mismo tiempo.'
+      value: 'VALERIA: Estoy muy cansada... '
+      objectReference: {fileID: 0}
+    - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: 'respuestaA.Array.data[1]'
+      value: necesito respirar un momento. No puedo con todo al mismo tiempo.
       objectReference: {fileID: 0}
     - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: 'respuestaB.Array.data[0]'
-      value: 'VALERIA: No puedo perder tiempo. Tengo demasiadas cosas que hacer.'
+      value: 'VALERIA: No puedo perder tiempo.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3996836862069293856, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+      propertyPath: 'respuestaB.Array.data[1]'
+      value: Tengo demasiadas cosas que hacer.
       objectReference: {fileID: 0}
     - target: {fileID: 8372467993065101819, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
       propertyPath: m_Pivot.x
@@ -857,6 +872,28 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+--- !u!114 &1976438645 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5244033536175147749, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+  m_PrefabInstance: {fileID: 1976438644}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!114 &1976438646 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 444409589833726502, guid: 29eac08a709252b4db0316ec993590e8, type: 3}
+  m_PrefabInstance: {fileID: 1976438644}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &2076941017
 GameObject:
   m_ObjectHideFlags: 0
@@ -868,6 +905,7 @@ GameObject:
   - component: {fileID: 2076941020}
   - component: {fileID: 2076941019}
   - component: {fileID: 2076941018}
+  - component: {fileID: 2076941021}
   m_Layer: 0
   m_Name: DialogoEscena
   m_TagString: Player
@@ -935,10 +973,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ActivadorDialogo
   dialogos:
   - "VALERIA: Otra vez... No s\xE9 c\xF3mo voy a hacer todo hoy."
-  - 'MADRE (mensaje): No olvides que tienes que entregar tus trabajos. Esperamos
-    que te vaya bien.'
+  - 'MADRE (mensaje): No olvides que tienes que entregar tus trabajos.'
+  - Esperamos que te vaya bien.
   - 'JEFE (mensaje): Recuerda llegar puntual hoy.'
-  iniciarAlComenzarEscena: 1
+  iniciarAlComenzarEscena: 0
   requiereTecla: 0
   teclaInteraccion: 101
 --- !u!4 &2076941020
@@ -956,6 +994,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2076941021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2076941017}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb0be9f8a4fc1734b8b49f747997954d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PresentacionYObjetivo
+  imagenExteriorUI: {fileID: 1976438646}
+  spriteLugarExterior: {fileID: -768017238127916244, guid: 86122dbbca1ab314db06db003c0b8ef7, type: 3}
+  segundosExterior: 2.5
+  duracionFundido: 0.8
+  dialogoEscena: {fileID: 2076941019}
+  textoObjetivoUI: {fileID: 1976438645}
+  mensajeObjetivo: Ve a la escuela
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
